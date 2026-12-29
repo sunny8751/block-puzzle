@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#12262b">
+<title>블록 채우기</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 4'><path fill='%23ffbe3d' d='M0 0h2v2H0z'/><path fill='%23ff6b5e' d='M2 0h2v4H2z'/><path fill='%2355656b' d='M0 2h2v2H0z'/></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="menu">
+  <header><h1 id="name">블록 채우기</h1><p id="total"></p><button id="lang"></button></header>
+  <div id="worlds"></div>
+</main>
+
+<main id="game" hidden>
+  <header>
+    <button id="back" aria-label="레벨 목록">‹</button>
+    <div><strong id="title"></strong><span id="rule"></span></div>
+    <time id="clock">0:00</time>
+  </header>
+  <div id="stage"><div id="board"></div></div>
+  <footer>
+    <button id="undo">되돌리기</button>
+    <button id="reset">처음부터</button>
+    <button id="hint">힌트</button>
+    <button id="mute"></button>
+  </footer>
+</main>
+
+<div id="toast" role="status"></div>
+<dialog id="win">
+  <h2 id="winTitle"></h2>
+  <div id="winStars"></div>
+  <ul id="winList"></ul>
+  <button id="next" class="primary"></button>
+  <div class="row"><button id="again">다시 하기</button><button id="list">레벨 목록</button></div>
+</dialog>
+<script src="levels.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
